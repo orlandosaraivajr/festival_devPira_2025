@@ -1,6 +1,8 @@
-# Prática TDD
+# Test Driven Development (TDD) na Prática
 
-Desafio técnico aplicado na SECCOMP 2025
+## Uma demonstração com uso do framework Django
+
+Apresentação no Festival DevPira 2025
 
 
 
@@ -13,6 +15,7 @@ python3 -m virtualenv venv
 source venv/bin/activate
 pip install -r requirements.txt
 cd estagios/
+python manage.py makemigrations
 python manage.py migrate
 python manage.py test
 coverage run --source='.' manage.py test 
@@ -33,6 +36,7 @@ cd ..
 cd ..
 pip install -r requirements.txt
 cd estagios/
+python manage.py makemigrations
 python manage.py migrate
 python manage.py test
 coverage run --source='.' manage.py test 
